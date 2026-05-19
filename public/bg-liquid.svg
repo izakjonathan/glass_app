@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="a" cx="22%" cy="20%" r="60%"><stop offset="0" stop-color="#ffe7a3"/><stop offset=".38" stop-color="#ff5aa8"/><stop offset="1" stop-color="#071023"/></radialGradient>
+    <radialGradient id="b" cx="83%" cy="28%" r="52%"><stop offset="0" stop-color="#a6efff"/><stop offset=".45" stop-color="#6757ff" stop-opacity=".92"/><stop offset="1" stop-color="#071023" stop-opacity="0"/></radialGradient>
+    <radialGradient id="c" cx="54%" cy="88%" r="62%"><stop offset="0" stop-color="#9fffcd"/><stop offset=".45" stop-color="#2067ff"/><stop offset="1" stop-color="#070815" stop-opacity="0"/></radialGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" seed="11"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .17"/></feComponentTransfer></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#070812"/>
+  <rect width="1600" height="1200" fill="url(#a)"/>
+  <rect width="1600" height="1200" fill="url(#b)" style="mix-blend-mode:screen"/>
+  <rect width="1600" height="1200" fill="url(#c)" style="mix-blend-mode:screen"/>
+  <g filter="url(#soft)" opacity=".75">
+    <path d="M-50 809 C 222 618 388 961 650 765 S 1020 403 1246 622 1478 941 1688 742 L1688 1266 L-50 1266Z" fill="#f9ff75" opacity=".42"/>
+    <path d="M-30 227 C 203 95 414 214 548 351 S 801 503 1011 315 1378 72 1665 210 L1665 -75 L-30 -75Z" fill="#70f6ff" opacity=".40"/>
+    <circle cx="1196" cy="816" r="260" fill="#ff8c42" opacity=".38"/>
+    <circle cx="337" cy="706" r="320" fill="#8d68ff" opacity=".48"/>
+  </g>
+  <g opacity=".28" fill="none" stroke="#fff" stroke-width="2">
+    <path d="M110 1020 C 340 820 475 910 690 700 C 812 580 976 530 1140 650 C 1302 769 1410 728 1528 602"/>
+    <path d="M60 224 C 283 350 462 198 664 346 C 902 520 1074 222 1515 340"/>
+    <path d="M188 584 C 414 437 615 592 771 490 C 946 374 1170 360 1390 486"/>
+  </g>
+  <rect width="1600" height="1200" filter="url(#grain)" opacity=".48"/>
+  <rect width="1600" height="1200" fill="rgba(0,0,0,.16)"/>
+</svg>
